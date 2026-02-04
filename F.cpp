@@ -4,7 +4,7 @@ void cheer(int);
 
 int main ()
 {
-	 cheer(2.1);
+	 cheer(2.4);
 	 
 	 return 0;
 } 
